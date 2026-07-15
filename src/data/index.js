@@ -175,7 +175,7 @@ export const specializations = [
         title: 'n8n Automation Specialist',
         issuer: 'n8n.io',
         date: '2026',
-        credentialUrl: '#',
+        credentialUrl: 'https://community.n8n.io/badges/105/completed-n8n-course-level-2?username=leonardojulius',
         image: '/certificates/n8n-lvl2.JPG',
         icon: '/icons/n8n-white.svg',
         courses: [
