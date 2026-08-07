@@ -1,5 +1,23 @@
 export const projects = [
-
+    {
+        title: 'Matanao DMTS',
+        category: 'Web Application Development',
+        description: 'As the sole developer, I built this Document Management and Tracking System (DMTS) for the Local Government Unit of Matanao to modernize their workflow for tracking internal documents and communications.',
+        tags: ['Web Application', 'Document Tracking', 'System Administration'],
+        live: 'https://lgumatanao-dmts.com',
+        image: '/webdesigns/dmts-preview.png',
+        github: '',
+    },
+    {
+        title: 'Jammaila Skin / Cassandra',
+        category: 'Web Application Development',
+        description: 'A modern and elegant web application built with React to showcase skincare products and services for Jammaila Skin / Cassandra.',
+        tags: ['Web Application', 'React', 'Frontend'],
+        live: 'https://jammailaskin-cassandra.com',
+        openInNewTab: true,
+        image: '/webdesigns/jammaila-preview.png',
+        github: '',
+    },
     {
         title: 'Facebook Auto-Reply with Webhooks',
         category: 'n8n Automation',
@@ -45,26 +63,24 @@ export const projects = [
         live: '/webdesigns/fried-chicken-website-main/index.html',
         github: 'https://github.com/leonardojulius/fried-chicken-website',
     },
-    {
-        title: 'Last Minute LMS',
-        category: 'Web Design',
-        description: 'A comprehensive Learning Management System built with React and Vite. Features interactive course modules, progress tracking, and a modern dashboard layout.',
-        tags: ['React', 'Vite', 'JavaScript', 'CSS'],
-        live: 'https://leonardojulius.github.io/last-minute-lms/',
-        image: '/webdesigns/lms-preview.png',
-        github: 'https://github.com/leonardojulius/last-minute-lms',
-    },
 ]
 
 
 export const skills = [
     { category: 'AI & LLMs', items: ['Gemini/API', 'Groq/API', 'OpenRouter / APi', 'Kiro /  Claude Opus ', 'Prompt Engineering'] },
     { category: 'Automation', items: ['n8n', 'Custom Workflows', 'Webhooks', 'API Integrations', 'Event-Driven Systems'] },
-    { category: 'Development', items: ['Python', 'JavaScript', 'REST APIs', 'Docker'] },
+    { category: 'Development', items: ['Python', 'JavaScript', 'REST APIs', 'Docker', 'Git', 'GitHub Actions', 'CI/CD Pipelines'] },
     { category: 'Cloud & Data', items: ['AWS', 'PostgreSQL', 'Redis', 'Webhooks',] },
 ]
 
 export const experiences = [
+    {
+        role: 'Clerk (Web Developer)',
+        company: 'LGU-Matanao (Mayor\'s Office) | Davao del Sur Irrigation Management Office, Digos City',
+        period: 'July 2026 – Present',
+        description: 'Technology Stack (Highlights relevant to the job):\n• Frontend Development: Expertise in React.js (v19) using Vite for fast, modern web applications.\n• UI/UX Design: Familiarity with UI/UX principles, implementing responsive and intuitive interfaces using Material UI (MUI) and TailwindCSS.\n• Backend Integration: Experience building and integrating with robust RESTful APIs using Laravel (PHP) and Node.js tooling.\n• Database Management: Proficient in relational database design and management using MySQL 8.0, integrated with Redis for caching.',
+        tools: ['React.js (v19)', 'Vite', 'Material UI', 'TailwindCSS', 'Laravel', 'Node.js', 'MySQL 8.0', 'Redis'],
+    },
     {
         role: 'Clerk Processor B',
         company: 'National Irrigation Administration (NIA) – Region XI',

@@ -150,7 +150,7 @@ function Hero({ scrollTo, theme }) {
               <CloseIcon />
             </button>
             <iframe
-              src="/resume/ResumePortfolio.pdf"
+              src="/resume/github.pdf"
               className="resume-modal__iframe"
               title="Resume Preview"
             />

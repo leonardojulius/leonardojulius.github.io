@@ -73,6 +73,7 @@
   color: var(--color-text-secondary);
   font-size: 0.95rem;
   line-height: 1.7;
+  white-space: pre-wrap;
 }
 
 .experience__expand-btn {

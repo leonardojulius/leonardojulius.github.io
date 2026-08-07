@@ -30,11 +30,15 @@ function Projects() {
   }, [previewProject])
 
   const openPreview = (project) => {
+    if (project.openInNewTab && project.live && project.live !== '#') {
+      window.open(project.live, '_blank', 'noopener,noreferrer');
+      return;
+    }
     setPreviewProject(project)
     setDeviceView('desktop')
   }
 
-  const isWebDesign = (project) => project.category === 'Web Design'
+  const isWebDesign = (project) => project.category === 'Web Design' || project.category === 'Web Application Development'
 
   return (
     <section id="projects" className="section projects">
@@ -215,7 +219,7 @@ function Projects() {
             </div>
             <div className="preview-modal__body-wrapper">
               <div className={`preview-modal__body device-${deviceView}`}>
-                {previewProject.live && previewProject.live !== '#' ? (
+                {previewProject.live && previewProject.live !== '#' && !previewProject.noIframe ? (
                   <iframe src={previewProject.live} title={previewProject.title} className="preview-modal__iframe" />
                 ) : previewProject.image ? (
                   <img src={previewProject.image} alt={previewProject.title} className="preview-modal__image-fallback" />
