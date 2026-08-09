@@ -5,6 +5,7 @@ export const projects = [
         description: 'As the sole developer, I built this Document Management and Tracking System (DMTS) for the Local Government Unit of Matanao to modernize their workflow for tracking internal documents and communications.',
         tags: ['Web Application', 'Document Tracking', 'System Administration'],
         live: 'https://lgumatanao-dmts.com',
+        openInNewTab: true,
         image: '/webdesigns/dmts-preview.png',
         github: '',
     },
