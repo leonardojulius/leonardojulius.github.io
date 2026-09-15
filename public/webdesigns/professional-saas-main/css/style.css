@@ -108,7 +108,7 @@ image {
 
 
 .hero .container {
-    background: url('../images/hero-bg.png') no-repeat;
+    background: url('../images/hero-bg.webp') no-repeat;
     background-size: contain;
     background-position: center bottom;
     height: 550px;
@@ -585,7 +585,7 @@ image {
     
     
     .hero .container {
-        background: url('../images/hero-bg-mobile.png') no-repeat;
+        background: url('../images/hero-bg-mobile.webp') no-repeat;
         background-size: 350px 400px;
         background-position: bottom;
         height: 860px;

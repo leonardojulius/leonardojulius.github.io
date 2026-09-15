@@ -100,7 +100,7 @@ function Hero({ scrollTo, theme }) {
         </div>
         <div className="hero__image">
           <img
-            src="/profile/no-bg.png"
+            src="/profile/no-bg.webp"
             alt="Julius Leonardo"
             className={profileLoaded ? 'hero__profile--loaded' : ''}
             onLoad={() => setProfileLoaded(true)}
