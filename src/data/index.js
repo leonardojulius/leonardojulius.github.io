@@ -1,7 +1,7 @@
 export const projects = [
     {
         title: 'Dodo Cagasboy Pickleball Court',
-        category: 'Web Application Development',
+        category: 'Web Application Development & Booking Systems',
         description: 'A real-time court reservation and management system featuring live court occupancy monitoring, player digital QR passes with countdown timers, dynamic rate plans, and automated sales reporting.',
         tags: ['Web Application', 'React', 'Court Reservation', 'Real-time System'],
         live: 'https://cagasboypickleball.com/',
@@ -11,7 +11,7 @@ export const projects = [
     },
     {
         title: 'Matanao DMTS',
-        category: 'Web Application Development',
+        category: 'Web Application Development & Booking Systems',
         description: 'As the sole developer, I built this Document Management and Tracking System (DMTS) for the Local Government Unit of Matanao to modernize their workflow for tracking internal documents and communications.',
         tags: ['Web Application', 'Document Tracking', 'System Administration'],
         live: 'https://lgumatanao-dmts.com',
@@ -20,13 +20,23 @@ export const projects = [
         github: '',
     },
     {
-        title: 'Jammaila Skin / Cassandra',
-        category: 'Web Application Development',
-        description: 'A modern and elegant web application built with React to showcase skincare products and services for Jammaila Skin / Cassandra.',
-        tags: ['Web Application', 'React', 'Frontend'],
-        live: 'https://jammailaskin-cassandra.com',
+        title: 'Pickle Garden',
+        category: 'Web Application Development & Booking Systems',
+        description: 'An online pickleball court reservation and café bar portal featuring court scheduling, walk-in support, and integrated cashless payments (GCash, Maya, QR Ph).',
+        tags: ['Web Application', 'React', 'Court Reservation', 'Online Payments'],
+        live: 'https://picklegarden.net',
         openInNewTab: true,
-        image: '/webdesigns/jammaila-preview.webp',
+        image: '/webdesigns/picklegarden-preview.png',
+        github: '',
+    },
+    {
+        title: 'Ridragon Pickle Forest',
+        category: 'Web Application Development & Booking Systems',
+        description: 'An online multi-court pickleball reservation system for Ridragon Pickle Forest featuring live court status monitoring, real-time slot availability, and online booking.',
+        tags: ['Web Application', 'React', 'Court Reservation', 'Real-time System'],
+        live: 'https://ridragon.com',
+        openInNewTab: true,
+        image: '/webdesigns/ridragon-preview.png',
         github: '',
     },
     {

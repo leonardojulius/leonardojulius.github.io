@@ -38,7 +38,7 @@ function Projects() {
     setDeviceView('desktop')
   }
 
-  const isWebDesign = (project) => project.category === 'Web Design' || project.category === 'Web Application Development'
+  const isWebDesign = (project) => project.category === 'Web Design' || project.category === 'Web Application Development' || project.category === 'Booking Systems' || project.category === 'Web Application Development & Booking Systems'
 
   return (
     <section id="projects" className="section projects">
